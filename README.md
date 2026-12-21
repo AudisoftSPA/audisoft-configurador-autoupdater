@@ -42,8 +42,8 @@ flowchart LR
 
 ### Parte 0 · Agregar el terminal en el portal
 
-En el portal: **Configuración → Dispositivos de marcaje → Terminales v2 →
-«Agregar terminal»**. Ponerle un nombre (se muestra en el equipo) y elegir la
+En el portal: **Asistencia → Control Asistencia → pestaña Dispositivos de
+marcaje → Terminales v2 → «Agregar terminal»**. Ponerle un nombre (se muestra en el equipo) y elegir la
 sucursal (el terminal recibe a las personas de esa sucursal).
 
 Al agregarlo, el portal muestra dos cosas. A quien lo agregó le llega **por
@@ -53,12 +53,15 @@ correo):
 | Qué | Para qué |
 |---|---|
 | **Dirección de conexión** (`https://…/terminal/…`) | Copiarla al tiro: se muestra una sola vez. Se pega en el configurador (paso 2.4) y funciona como la clave del terminal. |
-| **Clave de administrador del terminal** (6 dígitos, también por correo) | **No hay que escribirla en ninguna parte**: se le carga sola al terminal cuando se conecta. Sirve para entrar al menú del terminal, así que conviene guardarla. |
+| **Clave de administrador del terminal** (4 dígitos, también por correo) | **No hay que escribirla en ninguna parte**: se le carga sola al terminal cuando se conecta. Sirve para entrar al menú del terminal, así que conviene guardarla. |
 
 > **La dirección sirve para un solo terminal.** El primero que se conecta con
-> ella queda amarrado y ningún otro equipo la puede usar. Si se pierde o se
-> filtró, en el portal se genera otra con el botón **«Dirección»** del terminal
-> (la clave de administrador se mantiene).
+> ella queda amarrado y ningún otro equipo la puede usar. Si se pierde antes
+> de conectar el terminal, en el portal se genera otra con el botón
+> **«Dirección»** del terminal (la clave de administrador se mantiene). Si el
+> terminal ya estaba conectado, con una dirección nueva deja de marcar y, para
+> conectarlo con ella, primero hay que restablecerlo de fábrica (ver «Si algo
+> no funciona»).
 
 ---
 
@@ -167,11 +170,11 @@ terminal**. Si Windows muestra «Windows protegió su PC», hacer clic en
 | Problema | Qué hacer |
 |---|---|
 | El configurador no encuentra el terminal | Revisar que el computador y el terminal estén en el **mismo Wi-Fi** (no en la red de invitados) y pulsar **Buscar de nuevo**. La IP que muestra la pantalla del terminal (paso B2 ②) ayuda a confirmar que está en la misma red que el computador. |
-| El terminal aparece **No disponible** | Ya tiene clave de administrador: se configuró antes. Si es el mismo terminal, pegar la dirección con que se conectó (o generar una nueva para ese terminal en el portal). Si es un equipo reutilizado de otro lugar, restablecerlo de fábrica desde su menú y buscarlo de nuevo. |
+| El terminal aparece **No disponible** | Ya tiene clave de administrador: se configuró antes. Si es el mismo terminal, pegar **la misma dirección** con que se conectó. Desde la 1.4.0, con una dirección distinta (una nueva generada en el portal, o la de otra empresa si es un equipo reutilizado) el configurador no sigue: la única salida es **«Restablecer de fábrica…»** (botón abajo, en la búsqueda del terminal), que borra del terminal sus personas con sus huellas, rostros y tarjetas, y las marcas que aún no llegan al portal. **Antes de restablecerlo, consultar a soporte de Audisoft.** |
 | «Esta dirección ya se usó en otro terminal» | Cada dirección sirve para un solo terminal. Agregar este terminal en el portal (Parte 0) o generar una dirección nueva con el botón **«Dirección»**. |
 | «El portal no reconoce esta dirección» | Se generó una dirección más nueva o el terminal se eliminó del portal. Generar una dirección nueva en el portal con el botón **«Dirección»** y copiarla. |
 | Termina, pero «el terminal aún no informa conexión» | El Wi-Fi no tiene salida a internet o la bloquea. Probar con otra red. Si se configuró con una versión anterior a la 1.3.0, volver a configurarlo con la versión actual (pega la misma dirección): la 1.3.0 lo reinicia y lo deja conectado. |
-| El portal no muestra el terminal como conectado | Esperar un minuto (se reporta cada 20 segundos) y revisar en **Configuración → Dispositivos de marcaje → Terminales v2**. |
+| El portal no muestra el terminal como conectado | Esperar un minuto (se reporta cada 20 segundos) y revisar en **Asistencia → Control Asistencia → pestaña Dispositivos de marcaje → Terminales v2**. |
 | Cambió el Wi-Fi del lugar | Repetir solo la **Parte 1 · B** en el terminal. La conexión al portal se mantiene. |
 
 > **Desde la versión 1.1.0** el configurador ya no pide escribir la IP a mano,
